@@ -1,5 +1,5 @@
 plugins {
-   id 'net.fabricmc.fabric-loom-remap' version '1.10.1'
+    id 'fabric-loom' version '1.9-SNAPSHOT'
     id 'maven-publish'
 }
 
@@ -8,16 +8,13 @@ group = "com.darksxvisual"
 
 base { archivesName = "darksxvisual" }
 
-repositories {
-    mavenCentral()
-    maven { url = "https://maven.fabricmc.net/" }
-}
+repositories { mavenCentral() }
 
 dependencies {
-    minecraft "com.mojang:minecraft:1.21.11"
-    mappings "net.fabricmc:yarn:1.21.11+build.1:v2"
+    minecraft "com.mojang:minecraft:1.21.1"
+    mappings "net.fabricmc:yarn:1.21.1+build.3:v2"
     modImplementation "net.fabricmc:fabric-loader:0.16.5"
-    modImplementation "net.fabricmc.fabric-api:fabric-api:0.141.6+1.21.11"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:0.107.0+1.21.1"
 }
 
 tasks.withType(JavaCompile).configureEach { it.options.release = 21 }
